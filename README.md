@@ -97,7 +97,7 @@ Found an error or want a field added? Open an issue in this repository.
 
 ## More open data APIs
 
-Part of the [open data APIs catalogue](https://github.com/adminglobalcostdata/open-data-apis): all datasets by theme, with free samples.
+Part of the [open data APIs catalogue](https://github.com/adminglobalcostdata/open-data-apis): all datasets by theme, with free samples. Fields, extract and FAQ for this dataset: [adminglobalcostdata.github.io/datasets/alps-huts-and-refuges.html](https://adminglobalcostdata.github.io/datasets/alps-huts-and-refuges.html).
 
 Same theme:
 - [Peaks, Passes & Viewpoints: DE AT CH FR (OSM+IGN)](https://github.com/adminglobalcostdata/alps-peaks-and-passes)
